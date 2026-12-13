@@ -1,0 +1,9 @@
+# いったん全部を対象外にする
+/*
+
+# 必要なものだけ戻す
+!/.gitignore
+!/README.md
+!/Assets/
+/Assets/*
+!/Assets/Scripts/
