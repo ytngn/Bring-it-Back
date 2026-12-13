@@ -3,8 +3,7 @@
 家具の配置を記憶し、入れ替えられた家具を元の場所へ戻す、3D空間の間違い探しゲーム。
 大学の授業「先進情報専門演習（ヒューマンインタフェース）」の最終課題として、C#とUnityで制作。
 
-<!-- プレイ動画のGIFやYouTubeのリンクをここに貼る -->
-<!-- 例：![プレイ画面](docs/gameplay.gif) -->
+https://github.com/user-attachments/assets/841a630c-e6ef-444e-be8c-f51d0a29169c
 
 ## コンセプト
 
